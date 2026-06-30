@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪辑保险skill"
+  short_description: "Insurance Jianying draft editing."
+  default_prompt: "Use $jianying-insurance-skill to create or refine an insurance-themed Jianying video draft."
